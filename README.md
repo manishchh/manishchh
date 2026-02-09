@@ -15,10 +15,6 @@
 
 ![skills](https://skillicons.dev/icons?i=html,css,js,java,py,r,cpp,cs,tensorflow,nodejs,django,dotnet,react,mongodb,mysql,docker,git,figma,d3,bash,apple,linux,eclipse,vscode&theme=light)
 
-## GitHub Summary: 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=manishchh&layout=compact&theme=radical&langs_count=10)](https://github.com/manishchh/github-readme-stats)
-
-![Manish Chhetri Github Status](https://github-readme-stats.vercel.app/api?username=manishchh&show_icons=true&theme=radical)
 
 [LinkedIn]: https://www.linkedin.com/in/manish-chhetri-3b3aab215/
 
