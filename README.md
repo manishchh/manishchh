@@ -3,7 +3,7 @@
 
 🎓 Bachelors of Software Engineering (Honours)
 
-💡 Interests: Software Development, Web Applications, Data Science, AI
+💡 Interests: Software Development, Web Applications, Data Science & Analytics, AI
 
 🤝 Open to: Entry Roles/Graduate Opportunities
 
